@@ -11,7 +11,7 @@ export function ProductCard({ product }: { product: Product }) {
       <span className="thumb">
         {product.image ? (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={product.image} alt="" loading="lazy" />
+          <img src={eggs.jpg} alt="" loading="lazy" />
         ) : (
           <EggPlaceholder />
         )}
