@@ -16,7 +16,7 @@ export const site = {
   whatsapp: process.env.NEXT_PUBLIC_WHATSAPP || "",
   email: process.env.NEXT_PUBLIC_EMAIL || "",
   address: process.env.NEXT_PUBLIC_ADDRESS || "",
-  heroImage: process.env.NEXT_PUBLIC_HERO_IMAGE || "",
+  heroImage: process.env.NEXT_PUBLIC_HERO_IMAGE || ""/hero.jpg",
   storyImage: process.env.NEXT_PUBLIC_STORY_IMAGE || "",
   shippingFlat: num(process.env.NEXT_PUBLIC_SHIPPING_FLAT, 60),
   freeShippingOver: num(process.env.NEXT_PUBLIC_FREE_SHIPPING_OVER, 500),
