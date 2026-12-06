@@ -89,7 +89,7 @@ p { margin: 0 0 1em; }
 .hero-points li { display: flex; align-items: center; gap: 8px; }
 .hero-points svg { width: 18px; height: 18px; color: var(--leaf); flex: none; }
 .hero-art { position: relative; aspect-ratio: 1 / 1; max-width: 520px; width: 100%; margin-inline: auto; background: var(--yolk-soft); border-radius: 48% 52% 46% 54% / 55% 45% 55% 45%; display: grid; place-items: center; }
-.hero-art img { width: 86%; height: 86%; object-fit: cover; border-radius: 42% 58% 50% 50% / 52% 48% 52% 48%; }
+.hero-art img { width: 92%; height: 92%; object-fit: contain; mix-blend-mode: multiply; }
 .hero-art svg { width: 70%; height: 70%; }
 .hero-badge { position: absolute; left: -4px; bottom: 8%; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-m); padding: 12px 16px; box-shadow: var(--shadow); font-weight: 700; font-size: .9375rem; }
 .hero-badge span { display: block; font-weight: 400; color: var(--ink-soft); font-size: .8125rem; }
